@@ -1,25 +1,30 @@
 {
-  "name": "atelier_mcp",
-  "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
+  "name": "@sterfuchs/atelier",
+  "version": "0.1.0",
   "type": "module",
+  "mcpName": "io.github.sterfuchs/atelier",
+  "bin": {
+    "atelier": "./dist/server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsx watch src/server.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit"
+  },
   "dependencies": {
-    "@modelcontextprotocol/server": "^2.0.0",
-    "tsx": "^4.23.5",
+    "@modelcontextprotocol/server": "2.0.0",
     "zod": "^4.4.3"
   },
   "devDependencies": {
-    "@types/node": "^26.1.2",
-    "typescript": "^7.0.2"
-  },
-  "allowScripts": {
-    "esbuild@0.28.1": true
+    "@types/node": "^22.0.0",
+    "fast-check": "^4.9.0",
+    "tsup": "^8.5.1",
+    "tsx": "^4.19.0",
+    "typescript": "^7.0.2",
+    "vitest": "^4.1.10"
   }
 }
